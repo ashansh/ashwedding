@@ -1,0 +1,46 @@
+@import '@fontsource/cormorant-garamond/latin-400.css';
+@import '@fontsource/cormorant-garamond/latin-400-italic.css';
+@import '@fontsource/montserrat/latin-500.css';
+
+body { margin:0; color:#fff4de; background:#281b39; }
+main {
+  min-height:max(100svh,520px);
+  display:grid;
+  place-items:center;
+  text-align:center;
+  background:url(lake.svg) center bottom / 100% 36% no-repeat,
+    url(stars.svg) center top / 800px auto repeat,
+    radial-gradient(ellipse 75% 58% at 50% 94%,#ffcf90,transparent 70%),
+    linear-gradient(#251a38,#572d50 46%,#c26972 76%,#ffb47f);
+}
+section { padding-bottom:max(19svh,98px); }
+svg {width:84px;fill:none;stroke:#ffd692;stroke-width:1.6}
+p {font:500 clamp(10px,1vw,14px) Montserrat,sans-serif;letter-spacing:.36em;text-transform:uppercase;margin:2em 0 1em}
+h1,small {font:400 clamp(64px,9vw,160px)/1.14 'Cormorant Garamond',serif;margin:0}
+em {font-size:.68em;color:#ffd392}
+div {display:flex;align-items:center;justify-content:center;gap:14px;margin:20px auto;color:#ffd392}
+div::before,div::after {content:'';width:72px;height:1px;background:linear-gradient(90deg,transparent,#ffd392)}
+div::after {transform:rotate(180deg)}
+small {font-size:clamp(22px,2vw,34px);font-style:italic}
+@media(max-width:680px){
+  main {background-size:135% 26%,600px auto,auto,auto; min-height:max(100svh,610px)}
+  section {padding-bottom:max(15svh,90px)}
+  em {display:block;line-height:.8}
+  h1 {font-size:min(20vw,10svh + 12px)}
+  svg {width:65px}
+  p {margin:1.6em 0 2em}
+}
+main {position:relative}
+main::after {
+  content:"";
+  position:absolute;
+  bottom:10.91%;
+  width:min(4.6vw,7.2svh);
+  aspect-ratio:1;
+  border-radius:50%;
+  background:#ffe6a8;
+  box-shadow:0 0 32px #ffd390;
+}
+@media(max-width:680px){
+  main::after {bottom:7.88%;width:min(8vw,5svh)}
+}
